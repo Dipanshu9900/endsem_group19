@@ -1,0 +1,446 @@
+******************************************************************************
+                  TI ARM Linker PC v20.2.7                     
+******************************************************************************
+>> Linked Tue Nov 25 22:10:48 2025
+
+OUTPUT FILE NAME:   <Complete_GPS_tracker.out>
+ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 0000346d
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  FLASH                 00000000   00040000  000037e0  0003c820  R  X
+  SRAM                  20000000   00008000  00000680  00007980  RW X
+
+
+SEGMENT ALLOCATION MAP
+
+run origin  load origin   length   init length attrs members
+----------  ----------- ---------- ----------- ----- -------
+00000000    00000000    000037e0   000037e0    r-x
+  00000000    00000000    0000026c   0000026c    r-- .intvecs
+  0000026c    0000026c    00003374   00003374    r-x .text
+  000035e0    000035e0    000001d0   000001d0    r-- .const
+  000037b0    000037b0    00000030   00000030    r-- .cinit
+20000000    20000000    00000684   00000000    rw-
+  20000000    20000000    00000464   00000000    rw- .bss
+  20000468    20000468    00000200   00000000    rw- .stack
+  20000668    20000668    0000001c   00000000    rw- .data
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.intvecs   0    00000000    0000026c     
+                  00000000    0000026c     tm4c123gh6pm_startup_ccs.obj (.intvecs)
+
+.text      0    0000026c    00003374     
+                  0000026c    00000a4e     rtsv7M4_T_le_v4SPD16_eabi.lib : _printfi.c.obj (.text:__TI_printfi)
+                  00000cba    00000002                                   : div0.asm.obj (.text)
+                  00000cbc    00000694     gsm.obj (.text)
+                  00001350    00000460     rtsv7M4_T_le_v4SPD16_eabi.lib : strtod.c.obj (.text:strtod)
+                  000017b0    00000424     gps.obj (.text)
+                  00001bd4    00000340     main.obj (.text)
+                  00001f14    00000270     rtsv7M4_T_le_v4SPD16_eabi.lib : _printfi.c.obj (.text:_pconv_a)
+                  00002184    000001d0                                   : _printfi.c.obj (.text:_pconv_g)
+                  00002354    000001b6                                   : fd_add_t2.asm.obj (.text)
+                  0000250a    00000002     --HOLE-- [fill = 0]
+                  0000250c    00000168     uart.obj (.text)
+                  00002674    0000013c     rtsv7M4_T_le_v4SPD16_eabi.lib : _printfi.c.obj (.text:_pconv_e)
+                  000027b0    00000136                                   : fd_div_t2.asm.obj (.text)
+                  000028e6    00000002     --HOLE-- [fill = 0]
+                  000028e8    00000124                                   : _printfi.c.obj (.text:fcvt)
+                  00002a0c    00000110                                   : s_scalbn.c.obj (.text:scalbn)
+                  00002b1c    000000fc                                   : fd_mul_t2.asm.obj (.text)
+                  00002c18    000000b4     led.obj (.text)
+                  00002ccc    000000b1     rtsv7M4_T_le_v4SPD16_eabi.lib : _printfi.c.obj (.text:_ltostr)
+                  00002d7d    00000001     --HOLE-- [fill = 0]
+                  00002d7e    0000009c                                   : memcpy_t2.asm.obj (.text)
+                  00002e1a    00000096                                   : ull_div_t2.asm.obj (.text)
+                  00002eb0    00000086                                   : fd_cmp_t2.asm.obj (.text:__aeabi_cdcmple)
+                  00002f36    00000086                                   : fd_cmp_t2.asm.obj (.text:__aeabi_cdrcmple)
+                  00002fbc    0000007a                                   : memset_t2.asm.obj (.text)
+                  00003036    0000006e                                   : _printfi.c.obj (.text:_mcpy)
+                  000030a4    0000006e                                   : fd_tos_t2.asm.obj (.text)
+                  00003112    00000068                                   : copy_decompress_lzss.c.obj (.text:decompress:lzss:__TI_decompress_lzss)
+                  0000317a    00000002     --HOLE-- [fill = 0]
+                  0000317c    00000064                                   : s_frexp.c.obj (.text:frexp)
+                  000031e0    00000056                                   : _printfi.c.obj (.text:_pconv_f)
+                  00003236    00000054                                   : _ltoa.c.obj (.text:__TI_ltoa)
+                  0000328a    00000052                                   : _printfi.c.obj (.text:_ecpy)
+                  000032dc    0000004c                                   : atoi.c.obj (.text:atoi)
+                  00003328    00000048                                   : fd_toi_t2.asm.obj (.text)
+                  00003370    00000044                                   : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit:__TI_auto_init_nobinit_nopinit)
+                  000033b4    00000040                                   : sprintf.c.obj (.text:sprintf)
+                  000033f4    0000003e                                   : _printfi.c.obj (.text:_fcpy)
+                  00003432    00000038                                   : fs_tod_t2.asm.obj (.text)
+                  0000346a    00000002     --HOLE-- [fill = 0]
+                  0000346c    00000034                                   : boot_cortex_m.c.obj (.text:_c_int00_noargs:_c_int00_noargs)
+                  000034a0    00000034                                   : strstr.c.obj (.text:strstr)
+                  000034d4    0000002e                                   : i_tofd_t2.asm.obj (.text)
+                  00003502    0000001c                                   : memccpy.c.obj (.text:memccpy)
+                  0000351e    0000001a                                   : s_copysign.c.obj (.text:copysign)
+                  00003538    00000018                                   : sprintf.c.obj (.text:_outs)
+                  00003550    00000016                                   : strchr.c.obj (.text:strchr)
+                  00003566    00000014                                   : strlen.c.obj (.text:strlen)
+                  0000357a    00000012                                   : atof.c.obj (.text:atof)
+                  0000358c    00000012                                   : wcslen.c.obj (.text:wcslen)
+                  0000359e    0000000e                                   : copy_decompress_none.c.obj (.text:decompress:none:__TI_decompress_none)
+                  000035ac    0000000c                                   : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init)
+                  000035b8    0000000c     tm4c123gh6pm_startup_ccs.obj (.text)
+                  000035c4    0000000a     rtsv7M4_T_le_v4SPD16_eabi.lib : sprintf.c.obj (.text:_outc)
+                  000035ce    00000002     --HOLE-- [fill = 0]
+                  000035d0    00000008                                   : errno.c.obj (.text:__aeabi_errno_addr)
+                  000035d8    00000004                                   : pre_init.c.obj (.text:_system_pre_init)
+                  000035dc    00000004                                   : exit.c.obj (.text:abort:abort)
+
+.const     0    000035e0    000001d0     
+                  000035e0    00000101     rtsv7M4_T_le_v4SPD16_eabi.lib : ctype.c.obj (.const:.string:_ctypes_)
+                  000036e1    00000007     --HOLE-- [fill = 0]
+                  000036e8    000000c8                                   : strtod.c.obj (.const:$O1$$)
+
+.cinit     0    000037b0    00000030     
+                  000037b0    0000000c     (__TI_handler_table)
+                  000037bc    00000004     --HOLE-- [fill = 0]
+                  000037c0    00000008     (.cinit..bss.load) [load image, compression = zero_init]
+                  000037c8    00000008     (.cinit..data.load) [load image, compression = lzss]
+                  000037d0    00000010     (__TI_cinit_table)
+
+.init_array 
+*          0    00000000    00000000     UNINITIALIZED
+
+.bss       0    20000000    00000464     UNINITIALIZED
+                  20000000    00000400     gsm.obj (.bss:rb_buf)
+                  20000400    00000064     (.common:store)
+
+.data      0    20000668    0000001c     UNINITIALIZED
+                  20000668    0000000c     main.obj (.data)
+                  20000674    00000008     gps.obj (.data)
+                  2000067c    00000004     gsm.obj (.data)
+                  20000680    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : errno.c.obj (.data)
+
+.stack     0    20000468    00000200     UNINITIALIZED
+                  20000468    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : boot_cortex_m.c.obj (.stack)
+                  2000046c    000001fc     --HOLE--
+
+__llvm_prf_cnts 
+*          0    20000000    00000000     UNINITIALIZED
+
+MODULE SUMMARY
+
+       Module                         code    ro data   rw data
+       ------                         ----    -------   -------
+    .\
+       gsm.obj                        1684    0         1028   
+       gps.obj                        1060    0         108    
+       main.obj                       832     0         12     
+       tm4c123gh6pm_startup_ccs.obj   12      620       0      
+       uart.obj                       360     0         0      
+       led.obj                        180     0         0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         4128    620       1148   
+                                                               
+    C:\ti\ccs1271\ccs\tools\compiler\ti-cgt-arm_20.2.7.LTS\lib\rtsv7M4_T_le_v4SPD16_eabi.lib
+       _printfi.c.obj                 4851    0         0      
+       strtod.c.obj                   1120    200       0      
+       fd_add_t2.asm.obj              438     0         0      
+       fd_div_t2.asm.obj              310     0         0      
+       s_scalbn.c.obj                 272     0         0      
+       fd_cmp_t2.asm.obj              268     0         0      
+       ctype.c.obj                    0       257       0      
+       fd_mul_t2.asm.obj              252     0         0      
+       memcpy_t2.asm.obj              156     0         0      
+       ull_div_t2.asm.obj             150     0         0      
+       memset_t2.asm.obj              122     0         0      
+       fd_tos_t2.asm.obj              110     0         0      
+       copy_decompress_lzss.c.obj     104     0         0      
+       s_frexp.c.obj                  100     0         0      
+       sprintf.c.obj                  98      0         0      
+       _ltoa.c.obj                    84      0         0      
+       atoi.c.obj                     76      0         0      
+       fd_toi_t2.asm.obj              72      0         0      
+       autoinit.c.obj                 68      0         0      
+       fs_tod_t2.asm.obj              56      0         0      
+       boot_cortex_m.c.obj            52      0         0      
+       strstr.c.obj                   52      0         0      
+       i_tofd_t2.asm.obj              46      0         0      
+       memccpy.c.obj                  28      0         0      
+       s_copysign.c.obj               26      0         0      
+       strchr.c.obj                   22      0         0      
+       strlen.c.obj                   20      0         0      
+       atof.c.obj                     18      0         0      
+       wcslen.c.obj                   18      0         0      
+       copy_decompress_none.c.obj     14      0         0      
+       copy_zero_init.c.obj           12      0         0      
+       errno.c.obj                    8       0         4      
+       exit.c.obj                     4       0         0      
+       pre_init.c.obj                 4       0         0      
+       div0.asm.obj                   2       0         0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         9033    457       4      
+                                                               
+       Stack:                         0       0         512    
+       Linker Generated:              0       44        0      
+    +--+------------------------------+-------+---------+---------+
+       Grand Total:                   13161   1121      1664   
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 000037d0 records: 2, size/record: 8, table size: 16
+	.bss: load addr=000037c0, load size=00000008 bytes, run addr=20000000, run size=00000464 bytes, compression=zero_init
+	.data: load addr=000037c8, load size=00000008 bytes, run addr=20000668, run size=0000001c bytes, compression=lzss
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 000037b0 records: 3, size/record: 4, table size: 12
+	index: 0, handler: __TI_decompress_lzss
+	index: 1, handler: __TI_decompress_none
+	index: 2, handler: __TI_zero_init
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address   name                          
+-------   ----                          
+000035dd  C$$EXIT                       
+00002c6f  LED_Blue_Off                  
+00002c63  LED_Blue_On                   
+00002c7b  LED_Blue_Toggle               
+00002c93  LED_Green_Off                 
+00002c87  LED_Green_On                  
+00002c9f  LED_Green_Toggle              
+00002c19  LED_Init                      
+00002c4b  LED_Red_Off                   
+00002c3f  LED_Red_On                    
+00002c57  LED_Red_Toggle                
+000035b9  ResetISR                      
+0000250d  UART0_init                    
+00001bf1  UART0_log                     
+000017e7  UART2_Handler                 
+000017b1  UART2_Interrupt_Config        
+00002573  UART2_init                    
+00000e4b  UART7_Handler                 
+00000daf  UART7_Init                    
+00000d87  UART7_TxString                
+000025e9  UART_read                     
+000025fd  UART_write                    
+00001c0d  UART_write_float              
+00001bd5  UART_write_string             
+20000668  __STACK_END                   
+00000200  __STACK_SIZE                  
+20000668  __STACK_TOP                   
+000037d0  __TI_CINIT_Base               
+000037e0  __TI_CINIT_Limit              
+000037b0  __TI_Handler_Table_Base       
+000037bc  __TI_Handler_Table_Limit      
+00003371  __TI_auto_init_nobinit_nopinit
+00003113  __TI_decompress_lzss          
+0000359f  __TI_decompress_none          
+00003237  __TI_ltoa                     
+ffffffff  __TI_pprof_out_hndl           
+0000026d  __TI_printfi                  
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+00000000  __TI_static_base__            
+000035ad  __TI_zero_init                
+00002eb1  __aeabi_cdcmpeq               
+00002eb1  __aeabi_cdcmple               
+00002f37  __aeabi_cdrcmple              
+000030a5  __aeabi_d2f                   
+00003329  __aeabi_d2iz                  
+0000235f  __aeabi_dadd                  
+000027b1  __aeabi_ddiv                  
+00002b1d  __aeabi_dmul                  
+00002355  __aeabi_dsub                  
+000035d1  __aeabi_errno_addr            
+00003433  __aeabi_f2d                   
+000034d5  __aeabi_i2d                   
+00000cbb  __aeabi_idiv0                 
+00000cbb  __aeabi_ldiv0                 
+00002fbd  __aeabi_memclr                
+00002fbd  __aeabi_memclr4               
+00002fbd  __aeabi_memclr8               
+00002d7f  __aeabi_memcpy                
+00002d7f  __aeabi_memcpy4               
+00002d7f  __aeabi_memcpy8               
+00002fbf  __aeabi_memset                
+00002fbf  __aeabi_memset4               
+00002fbf  __aeabi_memset8               
+00002e1b  __aeabi_uldivmod              
+ffffffff  __binit__                     
+ffffffff  __c_args__                    
+UNDEFED   __mpu_init                    
+20000468  __stack                       
+20000000  __start___llvm_prf_cnts       
+20000000  __stop___llvm_prf_cnts        
+0000346d  _c_int00_noargs               
+000035e0  _ctypes_                      
+UNDEFED   _system_post_cinit            
+000035d9  _system_pre_init              
+000035dd  abort                         
+0000357b  atof                          
+000032dd  atoi                          
+ffffffff  binit                         
+0000351f  copysign                      
+0000351f  copysignl                     
+20000668  current_lat                   
+2000066c  current_long                  
+20000670  current_speed                 
+00000cbd  delay_ms                      
+20000680  errno                         
+0000317d  frexp                         
+0000317d  frexpl                        
+00000000  g_pfnVectors                  
+000018eb  getLatitude                   
+00001a39  getLongitude                  
+00001b59  getSpeed                      
+00000ff3  gsmInit                       
+00000ea1  gsm_reset_hw                  
+20000674  i                             
+00002a0d  ldexp                         
+00002a0d  ldexpl                        
+00001d19  main                          
+00003503  memccpy                       
+00002d7f  memcpy                        
+00002fc5  memset                        
+00002a0d  scalbn                        
+00002a0d  scalbnl                       
+00000f31  sendAT                        
+00001099  sendToThingSpeak              
+20000678  sentence_status               
+000033b5  sprintf                       
+20000400  store                         
+00003551  strchr                        
+00003567  strlen                        
+000034a1  strstr                        
+00001351  strtod                        
+00001351  strtold                       
+0000358d  wcslen                        
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address   name                          
+-------   ----                          
+00000000  __TI_static_base__            
+00000000  g_pfnVectors                  
+00000200  __STACK_SIZE                  
+0000026d  __TI_printfi                  
+00000cbb  __aeabi_idiv0                 
+00000cbb  __aeabi_ldiv0                 
+00000cbd  delay_ms                      
+00000d87  UART7_TxString                
+00000daf  UART7_Init                    
+00000e4b  UART7_Handler                 
+00000ea1  gsm_reset_hw                  
+00000f31  sendAT                        
+00000ff3  gsmInit                       
+00001099  sendToThingSpeak              
+00001351  strtod                        
+00001351  strtold                       
+000017b1  UART2_Interrupt_Config        
+000017e7  UART2_Handler                 
+000018eb  getLatitude                   
+00001a39  getLongitude                  
+00001b59  getSpeed                      
+00001bd5  UART_write_string             
+00001bf1  UART0_log                     
+00001c0d  UART_write_float              
+00001d19  main                          
+00002355  __aeabi_dsub                  
+0000235f  __aeabi_dadd                  
+0000250d  UART0_init                    
+00002573  UART2_init                    
+000025e9  UART_read                     
+000025fd  UART_write                    
+000027b1  __aeabi_ddiv                  
+00002a0d  ldexp                         
+00002a0d  ldexpl                        
+00002a0d  scalbn                        
+00002a0d  scalbnl                       
+00002b1d  __aeabi_dmul                  
+00002c19  LED_Init                      
+00002c3f  LED_Red_On                    
+00002c4b  LED_Red_Off                   
+00002c57  LED_Red_Toggle                
+00002c63  LED_Blue_On                   
+00002c6f  LED_Blue_Off                  
+00002c7b  LED_Blue_Toggle               
+00002c87  LED_Green_On                  
+00002c93  LED_Green_Off                 
+00002c9f  LED_Green_Toggle              
+00002d7f  __aeabi_memcpy                
+00002d7f  __aeabi_memcpy4               
+00002d7f  __aeabi_memcpy8               
+00002d7f  memcpy                        
+00002e1b  __aeabi_uldivmod              
+00002eb1  __aeabi_cdcmpeq               
+00002eb1  __aeabi_cdcmple               
+00002f37  __aeabi_cdrcmple              
+00002fbd  __aeabi_memclr                
+00002fbd  __aeabi_memclr4               
+00002fbd  __aeabi_memclr8               
+00002fbf  __aeabi_memset                
+00002fbf  __aeabi_memset4               
+00002fbf  __aeabi_memset8               
+00002fc5  memset                        
+000030a5  __aeabi_d2f                   
+00003113  __TI_decompress_lzss          
+0000317d  frexp                         
+0000317d  frexpl                        
+00003237  __TI_ltoa                     
+000032dd  atoi                          
+00003329  __aeabi_d2iz                  
+00003371  __TI_auto_init_nobinit_nopinit
+000033b5  sprintf                       
+00003433  __aeabi_f2d                   
+0000346d  _c_int00_noargs               
+000034a1  strstr                        
+000034d5  __aeabi_i2d                   
+00003503  memccpy                       
+0000351f  copysign                      
+0000351f  copysignl                     
+00003551  strchr                        
+00003567  strlen                        
+0000357b  atof                          
+0000358d  wcslen                        
+0000359f  __TI_decompress_none          
+000035ad  __TI_zero_init                
+000035b9  ResetISR                      
+000035d1  __aeabi_errno_addr            
+000035d9  _system_pre_init              
+000035dd  C$$EXIT                       
+000035dd  abort                         
+000035e0  _ctypes_                      
+000037b0  __TI_Handler_Table_Base       
+000037bc  __TI_Handler_Table_Limit      
+000037d0  __TI_CINIT_Base               
+000037e0  __TI_CINIT_Limit              
+20000000  __start___llvm_prf_cnts       
+20000000  __stop___llvm_prf_cnts        
+20000400  store                         
+20000468  __stack                       
+20000668  __STACK_END                   
+20000668  __STACK_TOP                   
+20000668  current_lat                   
+2000066c  current_long                  
+20000670  current_speed                 
+20000674  i                             
+20000678  sentence_status               
+20000680  errno                         
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+ffffffff  __binit__                     
+ffffffff  __c_args__                    
+ffffffff  binit                         
+UNDEFED   __mpu_init                    
+UNDEFED   _system_post_cinit            
+
+[114 symbols]

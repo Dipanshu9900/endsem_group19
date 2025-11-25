@@ -1,0 +1,8 @@
+"./gps.obj"
+"./gsm.obj"
+"./led.obj"
+"./main.obj"
+"./tm4c123gh6pm_startup_ccs.obj"
+"./uart.obj"
+"../tm4c123gh6pm.cmd"
+-llibc.a
