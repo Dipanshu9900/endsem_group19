@@ -118,10 +118,6 @@ int main(void)
                 UART0_log("Data Sent. Waiting 45s...\r\n");
                 delay_ms(45000);
 
-            } else if (sentence_status == 2) {
-
-                i = 0;
-                sentence_status = 0;
-            }
+            } 
         }
 }
